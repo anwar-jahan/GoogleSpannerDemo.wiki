@@ -17,5 +17,5 @@ $(document).ready(function() {
     });
 });
 
-###  "<p class="greeting-id">"The ID is
-### "<p class="greeting-content"> "The content is
+###  "class="greeting-id" The ID is
+### "class="greeting-content" The content is
