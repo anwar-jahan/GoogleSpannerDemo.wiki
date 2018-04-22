@@ -21,4 +21,4 @@ $(document).ready(function() {
 ### "class="greeting-content" The content is
 
 
-### @ComponentScan(basePackages = {"org.example.main", "package.of.user.class"})
+### @ComponentScan(basePackages = {"org.package1", "org.package2"})
