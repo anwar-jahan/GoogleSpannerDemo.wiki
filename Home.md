@@ -19,3 +19,6 @@ $(document).ready(function() {
 
 ###  "class="greeting-id" The ID is
 ### "class="greeting-content" The content is
+
+
+### @ComponentScan(basePackages = {"org.example.main", "package.of.user.class"})
